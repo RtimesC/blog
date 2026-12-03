@@ -1,0 +1,27 @@
+{
+  "slug": "replayable-experiments",
+  "type": "note",
+  "title": "What makes a robot decision worth replaying?",
+  "topic": "Engineering notes",
+  "summary": "A short reflection on recording what a system knew at the moment it chose to act.",
+  "date": "2026-12-03",
+  "related": "reasonnav",
+  "sections": [
+    {
+      "title": "Keep the observation beside the decision",
+      "paragraphs": [
+        "A navigation run can end in the correct room for the wrong reason. A useful replay keeps the goal, the observation available at the time, the proposed action, and the observed outcome together. That lets someone trace a wrong turn back to perception, planning, or execution."
+      ]
+    },
+    {
+      "title": "Give the replay a question",
+      "paragraphs": [
+        "Try replaying a decision with the same observation and a different goal. Or keep the goal and remove a landmark from the observation summary. A single change creates a small comparison that is easier to interpret than repeating an entire route.",
+        "This is one way to read ReasonNav’s single-step experiment design. The replay is a tool for inspecting a claim about the system’s behavior."
+      ]
+    }
+  ],
+  "sources": [
+    {"label": "ReasonNav experiment scope", "url": "https://github.com/RtimesC/XJTLU-autonomous-vehicle-vln/tree/7cbbfa0"}
+  ]
+}

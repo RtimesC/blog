@@ -1,0 +1,27 @@
+{
+  "slug": "customer-book",
+  "type": "project",
+  "title": "Customer Book",
+  "category": "Software",
+  "topic": "Local-first software",
+  "summary": "A small browser app for organizing customer records and preparing batches of reports.",
+  "art": "book",
+  "date": "2026-12-01",
+  "sections": [
+    {
+      "title": "Give repeated work a home",
+      "paragraphs": [
+        "Customer Book groups records, historical reports, and drafts in one browser app. A pending queue leaves room to review a batch before copying its report text, and a shared report date can apply across the batch."
+      ]
+    },
+    {
+      "title": "Keep the data close",
+      "paragraphs": [
+        "The app stores records in IndexedDB and provides an encrypted backup workflow for moving or recovering them. Its data layer keeps customer and report records linked and checks imported backups before replacing the current state."
+      ]
+    }
+  ],
+  "sources": [
+    {"label": "Customer Book source and batch-reporting update", "url": "https://github.com/RtimesC/customer-book/tree/13124d1"}
+  ]
+}

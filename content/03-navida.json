@@ -1,0 +1,27 @@
+{
+  "slug": "navida",
+  "type": "project",
+  "title": "NaVIDA on Wheels",
+  "category": "Robotics",
+  "topic": "Robotics engineering",
+  "summary": "A deployment scaffold that connects a vision-language model to a ROS 2 vehicle.",
+  "art": "navida",
+  "date": "2026-07-03",
+  "sections": [
+    {
+      "title": "From an image to a bounded action",
+      "paragraphs": [
+        "The scaffold splits the workload across two machines. A Jetson publishes camera frames and sends recent observations with a language instruction. A remote inference service returns a chunk of proposed actions, and the Jetson converts a bounded portion into a ROS 2 velocity command. A serial bridge passes the command to the STM32 chassis controller."
+      ]
+    },
+    {
+      "title": "Make the loop testable",
+      "paragraphs": [
+        "The repository includes a mock inference backend for exercising the request and response path without the GPU model. The runtime also bounds motion commands and sends a stop command after a pulse or when inference fails. These are design features of the scaffold. The repository snapshot does not establish real-world navigation performance."
+      ]
+    }
+  ],
+  "sources": [
+    {"label": "NaVIDA vehicle runtime, mock backend, and worklog", "url": "https://github.com/RtimesC/VLN/tree/c52dc05"}
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "a-place-to-share",
+  "type": "note",
+  "title": "A place to share",
+  "topic": "Personal",
+  "summary": "On doing useful, interesting work and leaving enough of the process for someone else to follow.",
+  "date": "2026-12-03",
+  "sections": [
+    {
+      "title": "Share while the questions are still fresh",
+      "paragraphs": [
+        "This journal has room for projects, technical notes, odd ideas, and the small joys of getting something to work. A finished demo shows an outcome. A note about the decisions along the way can help someone else pick up where the demo ends."
+      ]
+    },
+    {
+      "title": "Keep a human hand in the work",
+      "paragraphs": [
+        "Codex helps turn project material into readable notes and maintain the site as it grows. Yantao can edit the entries directly, add personal context, and decide how the work should be presented. The aim is simple: become a capable developer by making useful, interesting things and sharing the process."
+      ]
+    }
+  ],
+  "sources": []
+}

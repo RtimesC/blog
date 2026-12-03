@@ -1,0 +1,29 @@
+{
+  "slug": "reasonnav",
+  "type": "project",
+  "title": "ReasonNav",
+  "category": "Robotics",
+  "topic": "Robotics research",
+  "summary": "Can a robot follow a language goal by looking, remembering, and taking one step at a time?",
+  "art": "reasonnav",
+  "date": "2026-10-12",
+  "sections": [
+    {
+      "title": "Start with a single decision",
+      "paragraphs": [
+        "ReasonNav explores vision-language navigation with a person in the loop. An operator carries an RGB-D camera and executes one movement at a time. The system combines the current observation, a goal, and earlier observations to propose a high-level action. The operator then records what happened.",
+        "That small loop gives the project a concrete unit of review. A replay can show the evidence available at a decision point, what the system proposed, and what followed."
+      ]
+    },
+    {
+      "title": "Separate observation from planning",
+      "paragraphs": [
+        "The tiered API design asks a smaller vision-language model to summarize observations and propose landmarks. A larger model uses those observations, the goal, and memory to choose the next navigation intent. There is also a deterministic mock mode for replaying the workflow without a model API.",
+        "The current scope is a human-in-the-loop research prototype. The model proposes intents and the operator carries them out. Direct vehicle control and real-world navigation performance remain open work."
+      ]
+    }
+  ],
+  "sources": [
+    {"label": "ReasonNav repository and experiment guide", "url": "https://github.com/RtimesC/XJTLU-autonomous-vehicle-vln/tree/7cbbfa0"}
+  ]
+}
